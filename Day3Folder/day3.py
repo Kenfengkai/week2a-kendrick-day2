@@ -55,7 +55,7 @@ print (myname +  ", " + mytitle + " commands you to " + mycommand)
 number1= input("Give me a number")
 number2= input("give me a second number")
 ans= int(number1) + int(number2)
-
+print("")
 
 
 
