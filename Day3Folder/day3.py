@@ -64,12 +64,12 @@
 ########################################################################
 # Task 5:
 
-name=input("Next! What is your Name?")
-item=input("what did you buy?")
-num_pens= input("How many "+ item)
+name=input("Next! What is your Name?" )
+item=input("what did you buy?" )
+num_pens= input("How many "+ item +" ? ")
 cost= num_pens* 1
 
-print(name + item + num_pens)
+print(name + item + num_pens + )
 
 
 
