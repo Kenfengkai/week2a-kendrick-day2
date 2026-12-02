@@ -69,7 +69,7 @@ item=input("what did you buy? ")
 num_pens= input("How many "+ item +" ? ")
 cost= num_pens* 1
 
-print("the total cost is $" + cost)
+print("the total cost is $" + cost + ".")
 
 
 
