@@ -65,7 +65,7 @@
 # Task 5:
 
 name=input("Next! What is your Name?")
-item
+item=input()
 num_pens= input("")
 
 
