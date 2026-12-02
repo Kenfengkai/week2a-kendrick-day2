@@ -15,7 +15,7 @@
 # # Task 1:
 
 myname= input ("What is your name?")
-
+mytitle= input ()
 
 
 
