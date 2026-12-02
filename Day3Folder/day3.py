@@ -14,11 +14,11 @@
 ########################################################################
 # # Task 1:
 
-myname= input ("What is your name? ")
-mytitle= input ("What is your title? ")
-mycommand= input ("what do you want? ")
+# myname= input ("What is your name? ")
+# mytitle= input ("What is your title? ")
+# mycommand= input ("what do you want? ")
 
-print (myname +  ", " + mytitle + " commands you to " + mycommand)
+# print (myname +  ", " + mytitle + " commands you to " + mycommand)
 
 
 
@@ -55,7 +55,7 @@ print (myname +  ", " + mytitle + " commands you to " + mycommand)
 number1= input("Give me a number")
 number2= input("give me a second number")
 ans= int(number1) + int(number2)
-print("these numbers combined equals " +str())
+print("these numbers combined equals " +str(ans))
 
 
 
