@@ -6,7 +6,8 @@ print("hello from day3")
 # Task 1:
 
 
-for
+for count in range(12):
+    print(count)
 
 
 
