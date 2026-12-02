@@ -18,7 +18,7 @@ myname= input ("What is your name? ")
 mytitle= input ("What is your title? ")
 mycommand= input ("what do you want? ")
 
-print (myname + mytitle + "commands you to " + mycommand)
+print (myname +  "," mytitle + "commands you to " + mycommand)
 
 
 
