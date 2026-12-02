@@ -6,7 +6,7 @@ print("hello from day3")
 # Task 1:
 my_ans1="3"
 my_ans2="6"
-my
+my_ans3="9"
 
 
 
