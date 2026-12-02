@@ -3,14 +3,14 @@
 # print("hello from day3")
 
 ########################################################################
-# Task 1:
-no1= 1
-number= 3
+# # Task 1:
+# no1= 1
+# number= 3
 
 
-for count in range(3,37,3):
-    print(no1, "x", number, "=", count)
-    no1 = no1 + 1
+# for count in range(3,37,3):
+#     print(no1, "x", number, "=", count)
+#     no1 = no1 + 1
 
 
 
