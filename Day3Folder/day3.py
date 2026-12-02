@@ -52,7 +52,7 @@ print (myname +  ", " + mytitle + " commands you to " + mycommand)
 
 
 
-numb
+number1= input()
 
 
 
