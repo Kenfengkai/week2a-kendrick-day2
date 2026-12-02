@@ -9,7 +9,7 @@ number= 3
 
 
 for count in range(3,37,3):
-    print(count, "x", number)
+    print(count, "x", number, "=")
 
 
 
