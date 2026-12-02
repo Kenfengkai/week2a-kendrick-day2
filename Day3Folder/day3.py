@@ -64,14 +64,14 @@
 ########################################################################
 # Task 5:
 
-name=input("Next! What is your Name? ")
-item=input("what did you buy? ")
-num_pens= input("How many "+ item +"s? ")
-cost= num_pens* 1
+# name=input("Next! What is your Name? ")
+# item=input("what did you buy? ")
+# num_pens= input("How many "+ item +"s? ")
+# cost= num_pens* 1
 
-print("the total cost is $" + cost + "." )
-payment_method=input("how would you like to pay? ")
-print("please pay " + cost + " via "+ payment_method +".")
+# print("the total cost is $" + cost + "." )
+# payment_method=input("how would you like to pay? ")
+# print("please pay " + cost + " via "+ payment_method +".")
 
 
 
