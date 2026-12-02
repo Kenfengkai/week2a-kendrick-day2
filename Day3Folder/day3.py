@@ -83,7 +83,7 @@
 # print(X== 5)
 
 secret= "nothing to SEE move along"
-answer
+answer=input("what is the secret code? ")
 
 
 
