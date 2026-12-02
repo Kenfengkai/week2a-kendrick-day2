@@ -16,7 +16,7 @@
 
 myname= input ("What is your name?")
 mytitle= input ("What is your title?")
-mycommand= input ("wha")
+mycommand= input ("what do you want")
 
 
 
