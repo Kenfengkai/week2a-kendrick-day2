@@ -70,7 +70,7 @@ num_pens= input("How many "+ item +" ? ")
 cost= num_pens* 1
 
 print("the total cost is $" + cost + "." )
-payment_method=input
+payment_method=input("how would you like to pay? ")
 
 
 
