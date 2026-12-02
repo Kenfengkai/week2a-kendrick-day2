@@ -9,8 +9,8 @@ number= 3
 
 
 for count in range(3,37,3):
-    print(, "x", number, "=", count)
-
+    print(no1, "x", number, "=", count)
+    
 
 
 
