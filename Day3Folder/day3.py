@@ -71,7 +71,7 @@ cost= num_pens* 1
 
 print("the total cost is $" + cost + "." )
 payment_method=input("how would you like to pay? ")
-print("please pay " + )
+print("please pay " + cost + "via ")
 
 
 
