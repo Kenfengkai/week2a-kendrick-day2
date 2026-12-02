@@ -53,7 +53,7 @@ print (myname +  ", " + mytitle + " commands you to " + mycommand)
 
 
 number1= input("Give me a number")
-number2= input
+number2= input("")
 
 
 
