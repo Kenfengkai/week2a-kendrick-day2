@@ -82,7 +82,7 @@
 # X= 5
 # print(X== 5)
 
-secret= "nothing to SEE move along"
+secret= "Spanish is easy Right?"
 answer=input("what is the secret code? ")
 if (answer == secret):
     print("come in please ")
