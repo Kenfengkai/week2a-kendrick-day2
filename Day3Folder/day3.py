@@ -15,7 +15,7 @@
 # # Task 1:
 
 myname= input ("What is your name?")
-mytitle= input ("what is your t")
+mytitle= input ("What is your title?")
 
 
 
