@@ -52,7 +52,7 @@ print (myname +  ", " + mytitle + " commands you to " + mycommand)
 
 
 
-number1= input(Give)
+number1= input("Give me a number")
 
 
 
