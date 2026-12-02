@@ -52,8 +52,8 @@
 
 
 
-number1= input("Give me a number")
-number2= input("give me a second number")
+number1= input("Give me a number ")
+number2= input("give me a second number ")
 ans= int(number1) + int(number2)
 print("these numbers combined equals " +str(ans))
 
